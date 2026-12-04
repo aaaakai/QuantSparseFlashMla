@@ -1,0 +1,5 @@
+{"status": "PASS", "ori_width": 16, "cmp_physical_pages": 32768, "descriptor_entries": 169728, "bitwise": true}
+{"status": "PASS", "ori_width": 17, "cmp_physical_pages": 106496, "descriptor_entries": 169728, "bitwise": true}
+{"status": "PASS", "ori_width": 263, "cmp_physical_pages": 114691, "descriptor_entries": 169728, "bitwise": true}
+{"status": "PASS", "ori_width": 8191, "cmp_physical_pages": 262144, "descriptor_entries": 169728, "bitwise": true}
+{"status": "PASS", "ori_width": 8192, "cmp_physical_pages": 270427, "descriptor_entries": 169728, "bitwise": true}

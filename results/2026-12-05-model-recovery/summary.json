@@ -1,0 +1,313 @@
+{
+  "paired": 1768,
+  "expected": 1768,
+  "qc_flags": 0,
+  "all": {
+    "overall": {
+      "eager": {
+        "n": 884,
+        "same_card_geomean": 0.9738954609624254,
+        "historical_geomean": 0.9915304125277569,
+        "sum_ratio": 1.0265740393287297,
+        "at_least_old": 318,
+        "within_5pct": 621,
+        "worst": {
+          "grid": "decode",
+          "case": [
+            5,
+            6,
+            2048
+          ],
+          "old_us": 77.26,
+          "new_us": 103.63
+        }
+      },
+      "graph": {
+        "n": 884,
+        "same_card_geomean": 0.9792332695696924,
+        "historical_geomean": 1.017983138367306,
+        "sum_ratio": 1.0293827085808585,
+        "at_least_old": 330,
+        "within_5pct": 606,
+        "worst": {
+          "grid": "decode",
+          "case": [
+            5,
+            6,
+            4096
+          ],
+          "old_us": 77.31,
+          "new_us": 105.06
+        }
+      }
+    },
+    "prefill": {
+      "eager": {
+        "n": 240,
+        "same_card_geomean": 1.0100374527873366,
+        "historical_geomean": 1.0174919403063247,
+        "sum_ratio": 1.0315189711114348,
+        "at_least_old": 129,
+        "within_5pct": 201,
+        "worst": {
+          "grid": "prefill",
+          "case": [
+            3,
+            1024,
+            1048576
+          ],
+          "old_us": 2623.0,
+          "new_us": 3156.35
+        }
+      },
+      "graph": {
+        "n": 240,
+        "same_card_geomean": 1.0135778662599335,
+        "historical_geomean": 1.0259305371648129,
+        "sum_ratio": 1.0350180357274326,
+        "at_least_old": 143,
+        "within_5pct": 197,
+        "worst": {
+          "grid": "prefill",
+          "case": [
+            3,
+            1024,
+            1048576
+          ],
+          "old_us": 2649.7,
+          "new_us": 3180.66
+        }
+      }
+    },
+    "fine_prefill": {
+      "eager": {
+        "n": 384,
+        "same_card_geomean": 0.994259266416074,
+        "historical_geomean": 0.9960858398376832,
+        "sum_ratio": 1.0004669814276106,
+        "at_least_old": 171,
+        "within_5pct": 360,
+        "worst": {
+          "grid": "fine_prefill",
+          "case": [
+            1,
+            1024,
+            130048
+          ],
+          "old_us": 895.09,
+          "new_us": 953.45
+        }
+      },
+      "graph": {
+        "n": 384,
+        "same_card_geomean": 0.9919516508631582,
+        "historical_geomean": 1.0004865769331648,
+        "sum_ratio": 0.9996729655250483,
+        "at_least_old": 172,
+        "within_5pct": 333,
+        "worst": {
+          "grid": "fine_prefill",
+          "case": [
+            1,
+            1024,
+            121856
+          ],
+          "old_us": 911.96,
+          "new_us": 989.86
+        }
+      }
+    },
+    "decode": {
+      "eager": {
+        "n": 260,
+        "same_card_geomean": 0.9133368171667584,
+        "historical_geomean": 0.9616220382635479,
+        "sum_ratio": 0.9144762320441588,
+        "at_least_old": 18,
+        "within_5pct": 60,
+        "worst": {
+          "grid": "decode",
+          "case": [
+            5,
+            6,
+            2048
+          ],
+          "old_us": 77.26,
+          "new_us": 103.63
+        }
+      },
+      "graph": {
+        "n": 260,
+        "same_card_geomean": 0.9306569588904468,
+        "historical_geomean": 1.0369151833377477,
+        "sum_ratio": 0.9323337202204086,
+        "at_least_old": 15,
+        "within_5pct": 76,
+        "worst": {
+          "grid": "decode",
+          "case": [
+            5,
+            6,
+            4096
+          ],
+          "old_us": 77.31,
+          "new_us": 105.06
+        }
+      }
+    }
+  },
+  "clean": {
+    "overall": {
+      "eager": {
+        "n": 884,
+        "same_card_geomean": 0.9738954609624254,
+        "historical_geomean": 0.9915304125277569,
+        "sum_ratio": 1.0265740393287297,
+        "at_least_old": 318,
+        "within_5pct": 621,
+        "worst": {
+          "grid": "decode",
+          "case": [
+            5,
+            6,
+            2048
+          ],
+          "old_us": 77.26,
+          "new_us": 103.63
+        }
+      },
+      "graph": {
+        "n": 884,
+        "same_card_geomean": 0.9792332695696924,
+        "historical_geomean": 1.017983138367306,
+        "sum_ratio": 1.0293827085808585,
+        "at_least_old": 330,
+        "within_5pct": 606,
+        "worst": {
+          "grid": "decode",
+          "case": [
+            5,
+            6,
+            4096
+          ],
+          "old_us": 77.31,
+          "new_us": 105.06
+        }
+      }
+    },
+    "prefill": {
+      "eager": {
+        "n": 240,
+        "same_card_geomean": 1.0100374527873366,
+        "historical_geomean": 1.0174919403063247,
+        "sum_ratio": 1.0315189711114348,
+        "at_least_old": 129,
+        "within_5pct": 201,
+        "worst": {
+          "grid": "prefill",
+          "case": [
+            3,
+            1024,
+            1048576
+          ],
+          "old_us": 2623.0,
+          "new_us": 3156.35
+        }
+      },
+      "graph": {
+        "n": 240,
+        "same_card_geomean": 1.0135778662599335,
+        "historical_geomean": 1.0259305371648129,
+        "sum_ratio": 1.0350180357274326,
+        "at_least_old": 143,
+        "within_5pct": 197,
+        "worst": {
+          "grid": "prefill",
+          "case": [
+            3,
+            1024,
+            1048576
+          ],
+          "old_us": 2649.7,
+          "new_us": 3180.66
+        }
+      }
+    },
+    "fine_prefill": {
+      "eager": {
+        "n": 384,
+        "same_card_geomean": 0.994259266416074,
+        "historical_geomean": 0.9960858398376832,
+        "sum_ratio": 1.0004669814276106,
+        "at_least_old": 171,
+        "within_5pct": 360,
+        "worst": {
+          "grid": "fine_prefill",
+          "case": [
+            1,
+            1024,
+            130048
+          ],
+          "old_us": 895.09,
+          "new_us": 953.45
+        }
+      },
+      "graph": {
+        "n": 384,
+        "same_card_geomean": 0.9919516508631582,
+        "historical_geomean": 1.0004865769331648,
+        "sum_ratio": 0.9996729655250483,
+        "at_least_old": 172,
+        "within_5pct": 333,
+        "worst": {
+          "grid": "fine_prefill",
+          "case": [
+            1,
+            1024,
+            121856
+          ],
+          "old_us": 911.96,
+          "new_us": 989.86
+        }
+      }
+    },
+    "decode": {
+      "eager": {
+        "n": 260,
+        "same_card_geomean": 0.9133368171667584,
+        "historical_geomean": 0.9616220382635479,
+        "sum_ratio": 0.9144762320441588,
+        "at_least_old": 18,
+        "within_5pct": 60,
+        "worst": {
+          "grid": "decode",
+          "case": [
+            5,
+            6,
+            2048
+          ],
+          "old_us": 77.26,
+          "new_us": 103.63
+        }
+      },
+      "graph": {
+        "n": 260,
+        "same_card_geomean": 0.9306569588904468,
+        "historical_geomean": 1.0369151833377477,
+        "sum_ratio": 0.9323337202204086,
+        "at_least_old": 15,
+        "within_5pct": 76,
+        "worst": {
+          "grid": "decode",
+          "case": [
+            5,
+            6,
+            4096
+          ],
+          "old_us": 77.31,
+          "new_us": 105.06
+        }
+      }
+    }
+  }
+}

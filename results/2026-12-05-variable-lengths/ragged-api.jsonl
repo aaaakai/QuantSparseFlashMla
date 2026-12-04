@@ -1,0 +1,4 @@
+{"status": "PASS", "scale": null, "same_rel": 0.0013746671219165892, "fp64_rel": 0.002055338599248926, "lse_abs": 9.5367431640625e-07, "identical": ["cu", "lengths", "static", "native"]}
+{"status": "PASS", "scale": 0.125, "same_rel": 0.0007013989663937702, "fp64_rel": 0.0017885554386934403, "lse_abs": 5.7220458984375e-06, "identical": ["cu", "lengths", "static", "native"]}
+{"status": "PASS", "offsets": [0, 2, 12], "same_rel": 0.0013746671219165892, "lse_abs": 1.9073486328125e-06}
+{"status": "PASS", "q": [1021, 1033], "ori": [1019, 10243], "cmp": [1027, 10149], "golden_rows": [0, 1, 2, 127, 128, 511, 1019, 1020, 1021, 1022, 1537, 2052, 2053], "length_forms_bitwise": true, "same_y_l2": 0.0017615955035741493, "same_lse_abs": 9.5367431640625e-07, "fp64_y_l2": 0.0020014989112598328, "fp64_lse_abs": 8.705234471051426e-07}

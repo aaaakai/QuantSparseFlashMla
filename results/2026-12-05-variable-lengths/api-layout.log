@@ -1,0 +1,9 @@
+{"status": "PASS", "scale": null, "same_rel": 0.0013746671219165892, "fp64_rel": 0.002055338599248926, "lse_abs": 9.5367431640625e-07, "identical": ["cu", "lengths", "static", "native"]}
+{"status": "PASS", "scale": 0.125, "same_rel": 0.0007013989663937702, "fp64_rel": 0.0017885554386934403, "lse_abs": 5.7220458984375e-06, "identical": ["cu", "lengths", "static", "native"]}
+/home/y00987228/qsmla_e8_grid_4eD1Fm/variable_run/implementation/qsmla_csa.py:316: UserWarning: Cannot create tensor with internal format while allow_internal_format=False, tensor will be created with base format. (Triggered internally at ../torch_npu/csrc/aten/common/TensorFactories.cpp:406.)
+  return torch.where(valid, page * 128 + (tokens % 128), -1)
+{"status": "PASS", "offsets": [0, 2, 12], "same_rel": 0.0013746671219165892, "lse_abs": 1.9073486328125e-06}
+CPU PASS: 2 pools, permuted pages, all 256 E8M0 codes, interleaved negative control
+CPU PASS: 2 pools, permuted pages, all 256 E8M0 codes, interleaved negative control
+{"B": 1, "S1": 6, "S2": 4096, "rows": [0, 1, 3, 5], "graph_bitwise": true, "same_l2": 0.0022648998925725214, "fp64_l2": 0.0019115316622308814, "lse_abs": 2.384185791015625e-06, "ascendc_shared_448_all_rows_l2": 0.0021930843828024513}
+{"B": 1, "S1": 1024, "S2": 4096, "rows": [0, 1, 512, 1023], "graph_bitwise": true, "same_l2": 0.0023110858657935628, "fp64_l2": 0.0019963947735894996, "lse_abs": 1.9073486328125e-06, "ascendc_shared_448_all_rows_l2": 0.0024495336050067706}

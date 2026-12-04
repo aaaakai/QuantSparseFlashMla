@@ -1,0 +1,834 @@
+[
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      1,
+      8192,
+      98304
+    ],
+    "mode": "eager",
+    "pid": 1429665,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1685.46,
+    "following_sample_delay_ms": 4665.28
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      1,
+      8192,
+      98304
+    ],
+    "mode": "graph",
+    "pid": 1429665,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1947.64,
+    "following_sample_delay_ms": 4401.66
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      1,
+      8192,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 1436778,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1457.45,
+    "following_sample_delay_ms": 1701.1
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      1,
+      8192,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 1436778,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1719.18,
+    "following_sample_delay_ms": 1437.97
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      1,
+      8192,
+      131072
+    ],
+    "mode": "eager",
+    "pid": 1445525,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 612.96,
+    "following_sample_delay_ms": 273.22
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      1,
+      8192,
+      131072
+    ],
+    "mode": "graph",
+    "pid": 1445525,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 874.41,
+    "following_sample_delay_ms": 10.34
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 1454976,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 942.55,
+    "following_sample_delay_ms": 55.88
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 1454976,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1099.43,
+    "following_sample_delay_ms": 5305.63
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 1463979,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 406.92,
+    "following_sample_delay_ms": 591.1
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 1463979,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 571.05,
+    "following_sample_delay_ms": 425.5
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      16,
+      6,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 1472788,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1030.1,
+    "following_sample_delay_ms": 2244.5
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      16,
+      6,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 1472788,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1178.08,
+    "following_sample_delay_ms": 2095.1
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      20,
+      6,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 1480805,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1387.52,
+    "following_sample_delay_ms": 1902.56
+  },
+  {
+    "file": "baseline.jsonl",
+    "case": [
+      20,
+      6,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 1480805,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1523.91,
+    "following_sample_delay_ms": 1764.71
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      1,
+      8192,
+      98304
+    ],
+    "mode": "eager",
+    "pid": 2184835,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 2948.07,
+    "following_sample_delay_ms": 3449.6
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      1,
+      8192,
+      98304
+    ],
+    "mode": "graph",
+    "pid": 2184835,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 3154.57,
+    "following_sample_delay_ms": 3241.67
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      1,
+      8192,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 2197422,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 696.37,
+    "following_sample_delay_ms": 241.25
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      1,
+      8192,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 2197422,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 904.32,
+    "following_sample_delay_ms": 31.92
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      1,
+      8192,
+      131072
+    ],
+    "mode": "eager",
+    "pid": 2206737,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 129.65,
+    "following_sample_delay_ms": 807.71
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      1,
+      8192,
+      131072
+    ],
+    "mode": "graph",
+    "pid": 2206737,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 361.25,
+    "following_sample_delay_ms": 574.76
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 2207799,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 600.0,
+    "following_sample_delay_ms": 398.8
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 2207799,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 758.94,
+    "following_sample_delay_ms": 238.44
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 2209182,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 424.5,
+    "following_sample_delay_ms": 573.96
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 2209182,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 587.94,
+    "following_sample_delay_ms": 409.12
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      16,
+      6,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 2210964,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1043.72,
+    "following_sample_delay_ms": 2227.19
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      16,
+      6,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 2210964,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1189.68,
+    "following_sample_delay_ms": 2079.85
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      20,
+      6,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 2212287,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 2034.72,
+    "following_sample_delay_ms": 1255.86
+  },
+  {
+    "file": "final-default.jsonl",
+    "case": [
+      20,
+      6,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 2212287,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 2169.51,
+    "following_sample_delay_ms": 1119.66
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      98304
+    ],
+    "mode": "eager",
+    "pid": 2101570,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 196.06,
+    "following_sample_delay_ms": 690.15
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      98304
+    ],
+    "mode": "graph",
+    "pid": 2101570,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 476.84,
+    "following_sample_delay_ms": 407.98
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 2107313,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1859.92,
+    "following_sample_delay_ms": 1282.65
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 2107313,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 2150.91,
+    "following_sample_delay_ms": 990.36
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      131072
+    ],
+    "mode": "eager",
+    "pid": 2110740,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 5203.57,
+    "following_sample_delay_ms": 1350.63
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      131072
+    ],
+    "mode": "graph",
+    "pid": 2110740,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 5508.77,
+    "following_sample_delay_ms": 1044.09
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 2112930,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 222.46,
+    "following_sample_delay_ms": 776.1
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 2112930,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 370.54,
+    "following_sample_delay_ms": 626.6
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 2130062,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1548.92,
+    "following_sample_delay_ms": 1689.06
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 2130062,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1702.83,
+    "following_sample_delay_ms": 1533.75
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      16,
+      6,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 2144973,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 998.14,
+    "following_sample_delay_ms": 0.47
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      16,
+      6,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 2144973,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1134.5,
+    "following_sample_delay_ms": 2118.76
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      20,
+      6,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 2148273,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 181.86,
+    "following_sample_delay_ms": 816.3
+  },
+  {
+    "file": "baseline-large-pages.jsonl",
+    "case": [
+      20,
+      6,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 2148273,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 321.36,
+    "following_sample_delay_ms": 675.24
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      98304
+    ],
+    "mode": "eager",
+    "pid": 2152522,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 101.18,
+    "following_sample_delay_ms": 836.44
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      98304
+    ],
+    "mode": "graph",
+    "pid": 2152522,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 305.31,
+    "following_sample_delay_ms": 630.88
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 2156416,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 959.84,
+    "following_sample_delay_ms": 2273.71
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 2156416,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1170.57,
+    "following_sample_delay_ms": 2060.79
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      131072
+    ],
+    "mode": "eager",
+    "pid": 2157899,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1657.18,
+    "following_sample_delay_ms": 1568.14
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      1,
+      8192,
+      131072
+    ],
+    "mode": "graph",
+    "pid": 2157899,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1862.49,
+    "following_sample_delay_ms": 1361.41
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 2161163,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1816.26,
+    "following_sample_delay_ms": 1434.64
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 2161163,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1964.43,
+    "following_sample_delay_ms": 1285.07
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 2173003,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 570.38,
+    "following_sample_delay_ms": 428.2
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 2173003,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 724.86,
+    "following_sample_delay_ms": 272.32
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      16,
+      6,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 2175241,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1353.08,
+    "following_sample_delay_ms": 1909.91
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      16,
+      6,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 2175241,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1488.73,
+    "following_sample_delay_ms": 1772.84
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      20,
+      6,
+      102400
+    ],
+    "mode": "eager",
+    "pid": 2177302,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 276.52,
+    "following_sample_delay_ms": 722.08
+  },
+  {
+    "file": "final-large-pages.jsonl",
+    "case": [
+      20,
+      6,
+      102400
+    ],
+    "mode": "graph",
+    "pid": 2177302,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 413.21,
+    "following_sample_delay_ms": 583.95
+  },
+  {
+    "file": "repeat-A.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 2213181,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 333.77,
+    "following_sample_delay_ms": 665.25
+  },
+  {
+    "file": "repeat-A.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 2213181,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 491.11,
+    "following_sample_delay_ms": 506.27
+  },
+  {
+    "file": "repeat-A.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 2214236,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 850.99,
+    "following_sample_delay_ms": 147.61
+  },
+  {
+    "file": "repeat-A.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 2214236,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1007.6,
+    "following_sample_delay_ms": 2245.63
+  },
+  {
+    "file": "repeat-B.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 2215370,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1825.1,
+    "following_sample_delay_ms": 1585.85
+  },
+  {
+    "file": "repeat-B.jsonl",
+    "case": [
+      16,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 2215370,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1974.24,
+    "following_sample_delay_ms": 1435.32
+  },
+  {
+    "file": "repeat-B.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "eager",
+    "pid": 2217434,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1408.94,
+    "following_sample_delay_ms": 1905.58
+  },
+  {
+    "file": "repeat-B.jsonl",
+    "case": [
+      20,
+      6,
+      1048576
+    ],
+    "mode": "graph",
+    "pid": 2217434,
+    "nearby_other_pids": [],
+    "preceding_sample_age_ms": 1560.06,
+    "following_sample_delay_ms": 1753.14
+  }
+]

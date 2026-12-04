@@ -1,0 +1,1 @@
+{"name": "large-scores", "q": [1024], "ori": [4096], "cmp": [4096], "rows_run": 1024, "rows_compared": 10, "same_rel": 0.0003335301964916475, "same_abs": 0.015625, "fp64_rel": 0.0009458931585134989, "lse_abs": 0.0001068115234375, "lse_switch": true}

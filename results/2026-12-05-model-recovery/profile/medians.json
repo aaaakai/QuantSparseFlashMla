@@ -1,0 +1,50 @@
+{
+  "legacy": {
+    "resolve_model": {
+      "Task Duration(us)": 6.959,
+      "aiv_mte2_time(us)": 1.184,
+      "aiv_vec_time(us)": 0.794,
+      "aiv_scalar_time(us)": 3.92,
+      "aic_mac_ratio": 0.0
+    },
+    "csa_fixed_kernel": {
+      "Task Duration(us)": 63.089,
+      "aiv_mte2_time(us)": 36.15,
+      "aiv_vec_time(us)": 35.036,
+      "aiv_scalar_time(us)": 29.792,
+      "aic_mac_ratio": 0.761
+    }
+  },
+  "slabside": {
+    "resolve_model": {
+      "Task Duration(us)": 13.295,
+      "aiv_mte2_time(us)": 0.908,
+      "aiv_vec_time(us)": 8.254,
+      "aiv_scalar_time(us)": 3.157,
+      "aic_mac_ratio": 0.0
+    },
+    "csa_fixed_kernel": {
+      "Task Duration(us)": 67.962,
+      "aiv_mte2_time(us)": 35.45,
+      "aiv_vec_time(us)": 38.317,
+      "aiv_scalar_time(us)": 35.618,
+      "aic_mac_ratio": 0.704
+    }
+  },
+  "model_release": {
+    "resolve_model": {
+      "Task Duration(us)": 13.107,
+      "aiv_mte2_time(us)": 0.95,
+      "aiv_vec_time(us)": 8.051,
+      "aiv_scalar_time(us)": 3.032,
+      "aic_mac_ratio": 0.0
+    },
+    "csa_fixed_kernel": {
+      "Task Duration(us)": 66.414,
+      "aiv_mte2_time(us)": 34.919,
+      "aiv_vec_time(us)": 36.368,
+      "aiv_scalar_time(us)": 35.439,
+      "aic_mac_ratio": 0.724
+    }
+  }
+}
