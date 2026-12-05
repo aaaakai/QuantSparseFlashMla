@@ -1053,16 +1053,14 @@ def _mode2_resolve_records(ids, table, resolved, weights, count, visible, pages,
             row = tla.where(valid, row, invalid)
             if tla.const_expr(pair_descriptors):
                 peer = tla.gather(row, peer_lanes)
-                row_u = row.bitcast(tla.UInt32)
-                peer_u = peer.bitcast(tla.UInt32)
-                low = tla.min(row_u, peer_u).bitcast(tla.Int32)
-                high = tla.max(row_u, peer_u).bitcast(tla.Int32)
-                delta = high - low
-                both = tla.cmp(high, zero_i, mode="ge")
-                near = tla.cmp(delta.bitcast(tla.UInt32), max_delta, mode="lt", mask=both)
-                pair = tla.cmp(delta, zero_i, mode="ne", mask=near)
-                # Even lanes contain the lower address, odd lanes contain the tagged distance.
-                pair_entry = tla.where(odd_lanes, tla.bitwise_or(delta, pair_tag), low)
+                first = tla.where(odd_lanes, peer, row)
+                second = tla.where(odd_lanes, row, peer)
+                delta = second - first
+                first_live = tla.cmp(first, zero_i, mode="ge")
+                ascending = tla.cmp(second, first, mode="gt", mask=first_live)
+                pair = tla.cmp(delta.bitcast(tla.UInt32), max_delta, mode="lt", mask=ascending)
+                # A DMA pair must keep the logical order used by the QK and PV reductions.
+                pair_entry = tla.where(odd_lanes, tla.bitwise_or(delta, pair_tag), first)
                 row = tla.where(pair, pair_entry, row)
             _vector_view(descriptors, chunk, VL).store(row.bitcast(tla.UInt32))
             if tla.const_expr(weights is not None):
@@ -1625,8 +1623,8 @@ def _mode2_gather(dst, src, resolved, rows, pair_descriptors, cache_policy, prep
             low = first
             high = first + (b - tla.Int32(-_MODE2_PAIR_TAG)).to(tla.Int64)
         else:
-            low = first if first < second else second
-            high = second if first < second else first
+            low = first
+            high = second
             paired = a != invalid and b != invalid and high > low and high - low < max_delta
         if paired:
             _mode2_copy_pair(output, src, low, high, cache_policy, prepared=prepared)
